@@ -13,12 +13,12 @@ There are 2 heuristics, so far, that aren't based on SQL queries:
 
 # Calculations
 
-Diaphora is slow at exporting. The reasons are various:
+Diaphora is slow at exporting and the reasons are various:
 
-* It's written in Python.
 * Most calculations are made at export time.
 * It tries to use the decompiler.
+* It's written in Python.
 
-However, in most cases, the slow export time is a minor problem: we usually export once and diff many times. This is why most of the calculations are made at export time instead of doing them each time we diff 2 databases.
+In most cases, however, the slow export time is a minor problem: we usually export once and diff many times. This is why most of the calculations are made at export time instead of doing them each time we diff 2 databases.
 
 (To be continued)
