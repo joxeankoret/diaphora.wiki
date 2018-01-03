@@ -7,7 +7,6 @@ Welcome to the Diaphora wiki! In this wiki you will find the most common questio
 * [[How can I automate the diffing process?]]
 * [[Diaphora takes too long exporting!]]
 * [[Diaphora fails with a MemoryError!]]
-* [[Diaphora takes too long diffing!]]
 
 ## Usage notes
 
