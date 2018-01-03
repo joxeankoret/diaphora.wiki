@@ -6,4 +6,4 @@ In this wiki page I will try to explain with my own words (or shamelessly rippin
 * **Fuzzy Graph Hash**. The output "hash" of a function using fuzzy logic that consumes graphs. See **fuzzy hash**.
 * **Small Primes Product**. TBC.
 * **MD-Index**. TBC.
-
+* **Mnemonic**. From [wikipedia](https://en.wikipedia.org/wiki/Assembly_language#Opcode_mnemonics_and_extended_mnemonics): A symbolic name for a single executable machine language instruction.
