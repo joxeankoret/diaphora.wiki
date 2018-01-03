@@ -19,3 +19,7 @@ Welcome to the Diaphora wiki! In this wiki you will find the most common questio
 * [[Heuristics and their explanation]]
 * [[Explanation of every single field in the export/diffing dialog]]
 
+## Internals
+
+* [[Matching Strategy]]
+* [[Concepts and algorithms]]
