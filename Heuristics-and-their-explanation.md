@@ -241,12 +241,72 @@ Performance: Slow.
 
 ## Loop count
 
-The number of loops for both functions is the same.
+The number of loops for functions with at least 4 basic blocks and more than one single basic blocks is the same.
 
 Match quality: Poor.
 Performance: Slow.
 
 # Experimental heuristics
+
+NOTE: Most of these heuristics were written somewhere around 2015. They made sense at that time, on my mind. They will likely be removed in the future.
+
+## Same nodes, edges and strongly connected components
+
+The number of nodes, edges and the strongly connected components is the same for both functions.
+
+Match quality: Poor.
+Performance: Good.
+
+## Similar small pseudo-code
+
+The pseudo-code for both functions is the same, but it matches even too small functions.
+
+Match quality: Poor.
+Performance: Slow.
+
+## Small pseudo-code fuzzy AST hash
+
+Same as the "Pseudo-code Fuzzy AST" hash but applied to functions of any size.
+
+Match quality: Poor.
+Performance: Slow.
+
+## Equal small pseudo-code
+
+The non cleaned-up pseudo-code for small functions is the same.
+
+Match quality: Very poor.
+Performance: Slow.
+
+## Same low complexity, prototype and names
+
+The low cyclomatic complexity is the same, as well as the function's prototype and the constants and global variable names.
+
+Match quality: Poor.
+Performance: Good.
+
+## Same low complexity and names
+
+The low cyclomatic complexity is the same, as well as the constants and global variable names.
+
+Match quality: Very poor.
+Performance: Good.
+
+## Same graph
+
+The value for the number of nodes, edges, in-degree, out-degree, cyclomatic complexity, strongly connected components, loops, Tarjan's algorithm calculated topologic sort, strongly connected components Small-Primes-Product for functions with more than 5 basic blocks, is the same.
+
+Match quality: Good.
+Performance: Very slow.
+
+NOTES: For large databases (>25k functions) it might fail, for a reason, with the following error: ```OperationalError: database or disk is full```.
+
+## Brute-forcing
+
+Find good matches (ratio > 5.0) for every non matched function in both databases.
+
+Match quality: Good.
+Performance: Slow.
 
 # Unreliable heuristics
 
@@ -255,4 +315,25 @@ Performance: Slow.
 The summatory of the function's bytes is the same in both databases.
 
 Match quality: Unrealible.
+Performance: Good.
+
+## Strongly connected components
+
+The strongly connected components of both functions are the same.
+
+Match quality: Unrealible.
+Performance: Slow.
+
+## Loop count
+
+The number of loops for any function with at least one is the same.
+
+Match quality: Unreliable.
+Performance: Slow.
+
+## Strongly connected components SPP and names
+
+Same as "Strongly connected components SPP and names" but applied to functions of any size.
+
+Match quality: Unreliable.
 Performance: Good.
