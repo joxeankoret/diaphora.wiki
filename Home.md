@@ -7,10 +7,11 @@ Welcome to the Diaphora wiki! In this wiki you will find the most common questio
 * [[How can I automate the diffing process?]]
 * [[Diaphora takes too long exporting!]]
 * [[Diaphora fails with a MemoryError!]]
-* [[Diaphora and the Hex-Rays decompiler]]
+* [[Diaphora takes too long diffing!]]
 
 ## Usage notes
 
+* [[Diaphora and the Hex-Rays decompiler]]
 * [[Using Diaphora for patch diffing]]
 * [[Using Diaphora to find new functionality instead of for patch diffing]]
 
