@@ -12,13 +12,17 @@ $ export DIAPHORA_AUTO=1
 Then, run IDA in batch mode passing the path to diaphora. For IDA 7.0:
 
 ```$ ida -A -B -S/path/to/diaphora.py your_binary```
+
 or
+
 ```$ ida64 -A -B -S/path/to/diaphora.py your_binary```
 
 ...and for <= IDA 6.95:
 
 ```$ idaq -A -B -S/path/to/diaphora.py your_binary```
+
 or
+
 ```$ idaq64 -A -B -S/path/to/diaphora.py your_binary```
 
 Please remember that only IDA >= 6.8 is supported.
