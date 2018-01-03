@@ -1,3 +1,21 @@
 # Diaphora Wiki
 
 Welcome to the Diaphora wiki! In this wiki you will find the most common questions, problems, etc... that people found during the years of development of Diaphora.
+
+## Typical questions and problems
+
+* [[How can I automate the diffing process?]]
+* [[Diaphora takes too long exporting!]]
+* [[Diaphora fails with a MemoryError!]]
+* [[Diaphora and the Hex-Rays decompiler]]
+
+## Usage notes
+
+* [[Using Diaphora for patch diffing]]
+* [[Using Diaphora to find new functionality instead of for patch diffing]]
+
+## Features
+
+* [[Heuristics and their explanation]]
+* [[Explanation of every single field in the export/diffing dialog]]
+
