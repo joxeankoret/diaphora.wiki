@@ -1,0 +1,1 @@
+This is a common problem, specific to IDA, with rather big databases (usually more than 50,000 functions). The usual fix, since IDA version 7.0 is to use the 64bit binaries instead of the 32bit ones. Not the IDA binary for disassembling 64bit binaries but the 64bit binary version of IDA.
