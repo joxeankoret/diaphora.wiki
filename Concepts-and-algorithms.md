@@ -4,3 +4,6 @@ In this wiki page I will try to explain with my own words (or shamelessly rippin
 * **Call Graph**. From [wikipedia](https://en.wikipedia.org/wiki/Call_graph): A call graph (also known as a call multigraph) is a control flow graph, which represents calling relationships between subroutines in a computer program. Each node represents a procedure and each edge (f, g) indicates that procedure f calls procedure g. Thus, a cycle in the graph indicates recursive procedure calls.
 * **Fuzzy Hash**. A hash that uses fuzzy logic to match groups of elements. In opposite to, for example, a cryptographic hash that tries to match unequivocally a single element.
 * **Fuzzy Graph Hash**. The output "hash" of a function using fuzzy logic that consumes graphs. See **fuzzy hash**.
+* **Small Primes Product**. TBC.
+* **MD-Index**. TBC.
+
