@@ -186,7 +186,7 @@ Performance: Good.
 This heuristic finds, recursively, the callers and callees of the previously discovered "Best" and "Partial" matches.
 
 Match quality: Good.
-Performance: Good, over all.
+Performance: Slow.
  
 ## Slow heuristics
 
