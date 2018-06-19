@@ -13,6 +13,7 @@ Welcome to the Diaphora wiki! In this wiki you will find the most common questio
 * [[Diaphora and the Hex-Rays decompiler]]
 * [[Using Diaphora for patch diffing]]
 * [[Using Diaphora to find new functionality instead of for patch diffing]]
+* [[Project Specific Rules]]
 * [[Resuming crashed sessions]]
 
 ## Features
