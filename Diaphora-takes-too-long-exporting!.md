@@ -15,3 +15,7 @@ NOTE: Diaphora will not be able to show the assembly or pseudo-code differences 
 Diaphora tries to use, by default, the Hex-Rays decompiler. However, it will considerably slow down the export process. If the database is somehow "big" and/or the export process takes too long, uncheck the option ```"Use the decompiler if available"```.
 
 NOTE: Naturally, you will not be able to see the pseudo-code differences between databases.
+
+# Project Specific Rules
+
+In some cases, we don't really care about all the functions in the database and we're only interested in some specific functions. One can write a Python script using [[Project Specific Rules]] to filter which rows must be exported and which ones not, effectively reducing the time the export process will take.
