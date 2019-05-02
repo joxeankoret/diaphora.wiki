@@ -58,3 +58,8 @@ Or, if you prefer, you can just do the following:
 ```
 $ python /path/to/diaphora/diaphora.py first.db second.db -o output.db
 ```
+
+## Other environment variables for batch diffing
+
+* DIAPHORA_MAX_PROCESSED_ROWS: Maximum number of rows to process from a heuristic query.
+* DIAPHORA_TIMEOUT_LIMIT: Timeout (in seconds) to stop processing a heuristic.
