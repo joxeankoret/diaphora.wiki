@@ -46,6 +46,12 @@ Or, if you prefer, you can just do the following:
 $ python /path/to/diaphora/diaphora.py first.db second.db -o output.db
 ```
 
+# Importing diff results in batch mode
+
+```
+$ ida64 -A -S"/path/to/diaphora_load_and_import.py output.db first.db second.db" your_binary.i64
+```
+
 ## Other environment variables for batch diffing
 
 * DIAPHORA_MAX_PROCESSED_ROWS: Maximum number of rows to process from a heuristic query.
