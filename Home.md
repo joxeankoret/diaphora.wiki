@@ -8,6 +8,7 @@ Welcome to the Diaphora wiki! In this wiki you will find the most common questio
 * [[Diaphora takes too long exporting!]]
 * [[Diaphora fails with a MemoryError!]]
 * [[My temp folder is full!]]
+* [[IDA 7.x crashes when using Diaphora]]
 
 ## Usage notes
 
