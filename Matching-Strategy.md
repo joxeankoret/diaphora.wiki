@@ -5,8 +5,9 @@ In opposite to other binary program diffing tools, Diaphora is the only one that
 * A set of binaries is exported and calculations for function's are made.
 * SQL queries for matching functions in 2 databases are executed.
 * SQL queries are executed in order, starting from the most reliable one to the less reliable ones.
+* Then, the matches with the high scoring ratios are selected.
 
-There are 2 heuristics, so far, that aren't based on SQL queries:
+There are some heuristics that aren't based on SQL queries:
 
 * Callgraph matching, finding callers and callees of functions already matched.
 * Brute-forcing, finding good matches for functions that were not matched.
