@@ -29,7 +29,7 @@ Please remember that only IDA >= 6.8 is supported.
 
 # Diffing in batch mode
 
-The process is similar as to exporting: set environment variables, then run a tool. The process is the same for both IDA and Radare2:
+The process is similar as to exporting: set environment variables, then run a tool. The process is pure Python and doesn't require IDA:
 
 ```
 $ export DIAPHORA_AUTO=1
